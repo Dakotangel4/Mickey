@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "wLKabzlcMr9cc1B2vEad7"
+uri = "file://artifacts/mikco-website/public/images/hero.png"
+type = "image"
+title = "Professional Nigerian business team"
+
+[[generated]]
+id = "PZEL2Z7P-rAEJPGYl8oQs"
+uri = "file://artifacts/mikco-website/public/images/about.png"
+type = "image"
+title = "Nigerian corporate handshake"
+
+[[generated]]
+id = "D4rSqedhBK0sSFf-05t4I"
+uri = "file://artifacts/mikco-website/public/images/services.png"
+type = "image"
+title = "Nigerian tax professional working"
+
+[[generated]]
+id = "FQxEQtRBLieeAKAmSUxFI"
+uri = "file://artifacts/mikco-website/public/images/office.png"
+type = "image"
+title = "Modern Lagos corporate office"
