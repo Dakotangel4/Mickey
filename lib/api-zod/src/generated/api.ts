@@ -8,6 +8,47 @@
 import * as zod from "zod";
 
 /**
+ * @summary List published blog posts
+ */
+export const ListBlogPostsQueryParams = zod.object({
+  category: zod.coerce.string().optional(),
+});
+
+export const ListBlogPostsResponseItem = zod.object({
+  id: zod.number(),
+  title: zod.string(),
+  slug: zod.string(),
+  excerpt: zod.string(),
+  content: zod.string(),
+  category: zod.string(),
+  author: zod.string(),
+  published: zod.boolean(),
+  publishedAt: zod.coerce.date(),
+  createdAt: zod.coerce.date(),
+});
+export const ListBlogPostsResponse = zod.array(ListBlogPostsResponseItem);
+
+/**
+ * @summary Get a single blog post by slug
+ */
+export const GetBlogPostParams = zod.object({
+  slug: zod.coerce.string(),
+});
+
+export const GetBlogPostResponse = zod.object({
+  id: zod.number(),
+  title: zod.string(),
+  slug: zod.string(),
+  excerpt: zod.string(),
+  content: zod.string(),
+  category: zod.string(),
+  author: zod.string(),
+  published: zod.boolean(),
+  publishedAt: zod.coerce.date(),
+  createdAt: zod.coerce.date(),
+});
+
+/**
  * Returns server health status
  * @summary Health check
  */

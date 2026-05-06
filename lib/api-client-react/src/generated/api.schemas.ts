@@ -55,3 +55,24 @@ export interface OpenaiConversationWithMessages {
 export interface OpenaiError {
   error: string;
 }
+
+export interface BlogPost {
+  id: number;
+  title: string;
+  slug: string;
+  excerpt: string;
+  content: string;
+  category: string;
+  author: string;
+  published: boolean;
+  publishedAt: string;
+  createdAt: string;
+}
+
+export interface BlogError {
+  error: string;
+}
+
+export type ListBlogPostsParams = {
+  category?: string;
+};
